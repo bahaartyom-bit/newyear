@@ -8,7 +8,7 @@
 <style>body{margin:0;background:#000}#wait{position:fixed;inset:0;display:grid;place-items:center;color:#ffe3a6;font:20px/1.4 Georgia,serif;text-align:center;padding:30px;pointer-events:none}#wait b{font-size:34px;font-weight:400;text-shadow:0 0 18px #ffb84a;animation:w 1.4s ease-in-out infinite}@keyframes w{50%{opacity:.25;transform:scale(.7)}}</style>
 </head><body><main id="world"></main><div id="wait"><b>✦</b></div>
 <script>
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.__install=e}) // подарок открывается по ссылке, ставить ничего не нужно
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.__install=e}); // подарок открывается по ссылке, ставить ничего не нужно
 // Файлы зашифрованы. Ключ — в ссылке после #, на сервер он не уходит.
 (async()=>{
  const wait=document.getElementById('wait'),say=t=>{wait.textContent=t},name='newyear2027-key'
